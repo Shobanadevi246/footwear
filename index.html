@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Footwear</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Menu is added here by script.js -->
+  <div id="header"></div>
+
+  <main>
+  <!-- Big banner -->
+  <section id="home" class="hero">
+    <div class="hero-text">
+      <p class="eyebrow">THE NEXT STEP</p>
+      <h1>PREMIUM<br><span>SNEAKERS</span></h1>
+      <p>Style, comfort and performance<br>for your everyday moves.</p>
+      <a href="shop.html" class="btn">Shop Collection &rarr;</a>
+    </div>
+
+    <div class="stage tilt">
+      <img id="heroImage" alt="Featured sneaker">
+    </div>
+
+    <div class="side">
+      <div id="thumbs"></div>
+      <h3 id="heroName"></h3>
+    </div>
+  </section>
+  <!-- Collections -->
+  <section id="collections" class="block reveal">
+    <h2>EXPLORE COLLECTIONS</h2>
+    <div class="grid" id="collectionList"></div>
+  </section>
+  <!-- Products -->
+  <section id="shop" class="block reveal">
+    <div class="row">
+      <h2>BEST SELLERS</h2>
+      <div>
+        <button class="filter active" data-tag="all">All</button>
+        <button class="filter" data-tag="new">New In</button>
+        <button class="filter" data-tag="best">Best Sellers</button>
+        <button class="filter" data-tag="limited">Limited Edition</button>
+      </div>
+    </div>
+    <div class="grid" id="productList"></div>
+  </section>
+  <!-- New drops banner -->
+  <section id="drops" class="drops reveal">
+    <div>
+      <p class="eyebrow">LIMITED EDITION</p>
+      <h2>NEW DROPS</h2>
+      <p>Fresh releases. Limited stock.<br>Be the first to own them.</p>
+      <a href="shop.html" class="btn white">Shop Now &rarr;</a>
+    </div>
+    <div class="drop-photo tilt"><img id="dropImage" alt="New sneaker"></div>
+  </section>
+  <!-- About -->
+  <section id="about" class="block">
+    <div class="about reveal">
+      <div class="about-photo tilt"><img data-photo="1608231387042-66d1773070a5" alt="Sneaker close up"></div>
+      <div>
+        <p class="eyebrow">ABOUT US</p>
+        <h2>MORE THAN<br>SNEAKERS.</h2>
+        <p>Footwear is a place for people who love good shoes. We bring together style, quality and comfort for people on the move.</p>
+        <p>From daily walks to weekend plans, we help you find a pair that fits your feet and your style.</p>
+        <a href="about.html" class="btn outline">Learn More &rarr;</a>
+      </div>
+      <!-- Sample numbers: change them to your real numbers -->
+      <ul class="stats">
+        <li><b data-count="500">0</b>Products</li>
+        <li><b data-count="1200">0</b>Happy customers</li>
+        <li><b data-count="20">0</b>Brands</li>
+      </ul>
+    </div>
+
+    <div class="features">
+      <div class="feature reveal left"><b>01</b><h3>All-day comfort</h3><p>Soft cushioning that supports every step.</p></div>
+      <div class="feature reveal"><b>02</b><h3>Strong build</h3><p>Materials chosen to handle daily use.</p></div>
+      <div class="feature reveal"><b>03</b><h3>Fresh style</h3><p>Designs that go with jeans, joggers and more.</p></div>
+      <div class="feature reveal right"><b>04</b><h3>Fair price</h3><p>Good shoes for every budget.</p></div>
+    </div>
+  </section>
+  </main>
+
+  <!-- Footer is added here by script.js -->
+  <div id="footer"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

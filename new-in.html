@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>New In | Footwear</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Menu is added here by script.js -->
+  <div id="header"></div>
+
+  <main>
+  <section class="page-banner">
+    <div><p class="eyebrow">LAX360</p><h1>NEW IN</h1><p>The latest pairs in our store.</p></div>
+    <img data-photo="1606107557195-0e29a4b5b4aa" alt="">
+  </section>
+  <!-- New drops banner -->
+  <section id="drops" class="drops reveal">
+    <div>
+      <p class="eyebrow">LIMITED EDITION</p>
+      <h2>NEW DROPS</h2>
+      <p>Fresh releases. Limited stock.<br>Be the first to own them.</p>
+      <a href="shop.html" class="btn white">Shop Now &rarr;</a>
+    </div>
+    <div class="drop-photo tilt"><img id="dropImage" alt="New sneaker"></div>
+  </section>
+  <!-- Products -->
+  <section id="shop" class="block reveal">
+    <div class="row">
+      <h2>JUST ARRIVED</h2>
+      <div>
+        <button class="filter" data-tag="all">All</button>
+        <button class="filter active" data-tag="new">New In</button>
+        <button class="filter" data-tag="best">Best Sellers</button>
+        <button class="filter" data-tag="limited">Limited Edition</button>
+      </div>
+    </div>
+    <div class="grid" id="productList"></div>
+  </section>
+  </main>
+
+  <!-- Footer is added here by script.js -->
+  <div id="footer"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

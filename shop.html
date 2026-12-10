@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop | Footwear</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Menu is added here by script.js -->
+  <div id="header"></div>
+
+  <main>
+  <section class="page-banner">
+    <div><p class="eyebrow">LAX360</p><h1>SHOP</h1><p>Search and filter your favourite pair.</p></div>
+    <img data-photo="1606107557195-0e29a4b5b4aa" alt="">
+  </section>
+  <!-- Products -->
+  <section id="shop" class="block reveal">
+    <div class="row">
+      <h2>ALL SHOES</h2>
+      <input type="search" id="search" placeholder="Search sneakers...">
+      <div>
+        <button class="filter active" data-tag="all">All</button>
+        <button class="filter" data-tag="new">New In</button>
+        <button class="filter" data-tag="best">Best Sellers</button>
+        <button class="filter" data-tag="limited">Limited Edition</button>
+      </div>
+    </div>
+    <div class="grid" id="productList"></div>
+  </section>
+  </main>
+
+  <!-- Footer is added here by script.js -->
+  <div id="footer"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
