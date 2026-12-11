@@ -8,6 +8,7 @@ document.getElementById("header").outerHTML = `
       <a href="collections.html">Collections</a>
       <a href="new-in.html">New In</a>
       <a href="about.html">About</a>
+      <a href="contact.html">Contact Us</a>
     </nav>
     <div class="tools">
       <a href="shop.html#search" id="searchIcon" aria-label="Search"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></a>
