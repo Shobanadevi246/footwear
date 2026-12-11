@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Footwear</title>
+  <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+
+  <!-- ===== Top bar and menu ===== -->
+  <div class="topbar">Free shipping on orders over &#8377;2999</div>
+
+  <header>
+    <a href="index.html" class="logo"><img src="logo-shield.png" alt=""><span>LAX360<b>.</b></span></a>
+    <nav id="menu">
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="collections.html">Collections</a>
+      <a href="new-in.html">New In</a>
+      <a href="about.html">About</a>
+      <a href="contact.html" class="current">Contact</a>
+    </nav>
+    <button id="menuButton" aria-label="Menu">&#9776;</button>
+  </header>
+
+  <!-- ===== Big heading ===== -->
+  <section class="banner">
+    <p class="eyebrow">WE ARE HERE TO HELP</p>
+    <h1>CONTACT US</h1>
+    <p>Questions about an order, a size or a return? Send us a message.</p>
+  </section>
+
+  <!-- ===== Info cards ===== -->
+  <section class="wrap">
+    <div class="cards">
+      <div class="info-card">
+        <div class="icon">&#9993;</div>
+        <h3>Email</h3>
+        <p><a href="mailto:lax360@gmail.com">lax360@gmail.com</a></p>
+      </div>
+      <div class="info-card">
+        <div class="icon">&#9742;</div>
+        <h3>Phone</h3>
+        <p><a href="tel:+910000000000">+91 98765 43210</a></p>
+      </div>
+      <div class="info-card">
+        <div class="icon">&#9873;</div>
+        <h3>Address</h3>
+        <p>123 Fashion Street,<br>Style City</p>
+      </div>
+      <div class="info-card">
+        <div class="icon">&#9201;</div>
+        <h3>Working hours</h3>
+        <p>Mon to Sat<br>10 AM to 7 PM</p>
+      </div>
+    </div>
+
+    <!-- ===== Form + side box ===== -->
+    <div class="contact-grid">
+      <form id="contactForm" class="box" novalidate>
+        <h2>Send us a message</h2>
+
+        <div class="two">
+          <label>Your name
+            <input type="text" id="name" placeholder="Your full name">
+            <small class="error" id="nameError"></small>
+          </label>
+          <label>Email
+            <input type="email" id="email" placeholder="you@example.com">
+            <small class="error" id="emailError"></small>
+          </label>
+        </div>
+
+        <div class="two">
+          <label>Phone
+            <input type="tel" id="phone" placeholder="10 digit number">
+            <small class="error" id="phoneError"></small>
+          </label>
+          <label>Topic
+            <select id="topic">
+              <option>Order status</option>
+              <option>Size help</option>
+              <option>Return or exchange</option>
+              <option>Payment problem</option>
+              <option>Other</option>
+            </select>
+          </label>
+        </div>
+
+        <label>Message
+          <textarea id="message" rows="5" maxlength="500" placeholder="How can we help you?"></textarea>
+          <small class="count"><span id="counter">0</span> / 500</small>
+          <small class="error" id="messageError"></small>
+        </label>
+
+        <button type="submit" class="btn" id="sendButton">Send Message</button>
+        <p class="result" id="result" role="status"></p>
+      </form>
+
+      <aside class="box side">
+        <h2>Quick help</h2>
+        <p>Many answers are already on our site:</p>
+        <a class="help-link">Frequently asked questions</a>
+        <a  class="help-link">Shipping &amp; returns</a>
+        <a  class="help-link">Track my order</a>
+        <p class="note">We usually reply within one working day.</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer>
+    <div class="foot">
+      <div><h3>LAX360.</h3><p>Style, comfort and performance for your everyday moves.</p></div>
+      <div><h4>Shop</h4><a href="shop.html">All Shoes</a><a href="collections.html">Collections</a><a href="new-in.html">New In</a></div>
+      <div><h4>Help</h4><a href="contact.html">Contact Us</a><a href="faq.html">FAQ</a><a href="shipping-returns.html">Shipping &amp; Returns</a></div>
+      <div><h4>Company</h4><a href="about.html">About Us</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms &amp; Conditions</a></div>
+    </div>
+    <p class="copy">&copy; 2026 LAX360. All rights reserved.</p>
+  </footer>
+
+  <script src="contact.js"></script>
+</body>
+</html>
